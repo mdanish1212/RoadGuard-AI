@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786795930500,
+      "tag": "0000_spooky_shooting_star",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786796644394,
+      "tag": "0001_big_la_nuit",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786799876025,
+      "tag": "0002_normal_mojo",
+      "breakpoints": true
+    }
+  ]
+}
